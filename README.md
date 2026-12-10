@@ -34,8 +34,7 @@ Hostel-Management-System-DBMS/
 ├── README.md
 ├── docs/
 │   └── PROJECT-NOTES.md
-└── screenshots/
-    └── README.md
+
 ```
 
 ## Setup
