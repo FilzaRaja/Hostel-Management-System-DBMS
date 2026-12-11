@@ -75,5 +75,5 @@ The project should be treated as a demonstration of database-backed CRUD-style w
 
 ## Academic context and attribution
 
-A fourth-semester Database Systems course project. The user has described it as a group project with one teammate. Confirm the teammate's preferred name and exact contribution before adding individual contribution claims.
+A fourth-semester Database Systems course project.
 
